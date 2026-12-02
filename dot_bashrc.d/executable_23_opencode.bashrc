@@ -6,6 +6,6 @@ if [[ -d $HOME/.opencode/bin ]]; then
 fi
 
 if command -v opencode &> /dev/null; then
-    source <(opencode completion)
+    source <(opencode --completions bash)
 fi
 
